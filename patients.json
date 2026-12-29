@@ -1,0 +1,69 @@
+{
+    "p001": {
+        "name": "ritik",
+        "city": "bihar",
+        "age": 20,
+        "gender": "male",
+        "height": 1.5,
+        "weight": 25,
+        "disease": "FEVER",
+        "bmi": 11.11,
+        "verdict": "underweight"
+    },
+    "p002": {
+        "name": "akshat",
+        "city": "bhilwara",
+        "age": 23,
+        "gender": "male",
+        "height": 5.0,
+        "weight": 29.0,
+        "disease": "COLD",
+        "bmi": 1.16,
+        "verdict": "underweight"
+    },
+    "p003": {
+        "name": "deepanshu",
+        "city": "uttar pradesh",
+        "age": 20,
+        "gender": "male",
+        "height": 1.72,
+        "weight": 68,
+        "disease": "MALARIA",
+        "bmi": 22.99,
+        "verdict": "normal"
+    },
+    "p004": {
+        "name": "sahil",
+        "city": "jaipur",
+        "age": 25,
+        "gender": "male",
+        "height": 1.68,
+        "weight": 72,
+        "disease": "AIDS",
+        "bmi": 25.51,
+        "verdict": "normal"
+    },
+    "p005": {
+        "name": "ramchandar",
+        "city": "agra",
+        "age": 22,
+        "gender": "male",
+        "height": 1.75,
+        "weight": 80,
+        "disease": "ERECTILE DYSFUNCTION",
+        "bmi": 26.12,
+        "verdict": "normal"
+
+    },
+    "p007": {
+        "name": "rakshit",
+        "city": "bilwara",
+        "age": 1,
+        "gender": "male",
+        "height": 6.3,
+        "weight": 71.0,
+        "disease": "CANCER",
+        "bmi": 1.79,
+        "verdict": "underweight"
+    }
+}
