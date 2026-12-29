@@ -76,8 +76,8 @@ const patientData = {
     id: patientId,
     name: name,
     city: city,
-    age: 1,
-    gender: "male",
+    age: Number(document.getElementById("patient-age").value),
+    gender: document.getElementById("patient-gender").value,
     height: height,
     weight: weight,
     disease: disease
